@@ -1,0 +1,60 @@
+name: "Strategic Goal 3 — Sustainability"
+description: Propose an initiative aligned with this strategic goal
+title: "[Initiative]: "
+body:
+  - type: markdown
+    attributes:
+      value: "OCA Strategic Goal 3 — Sustainable across generations (discussion prototype)"
+  - type: dropdown
+    id: sm-goals
+    attributes:
+      label: S&M Goals
+      multiple: true
+      options:
+        - "3.1 — New organizational members"
+        - "3.2 — Membership renewal rate"
+        - "3.3 — New Sponsorship"
+        - "3.4 — Sponsorship renewals"
+        - "3.5 — Promote and support new training and crowdfunding"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or opportunity"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed initiative"
+    validations:
+      required: true
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: "Expected outcomes & KPIs"
+    validations:
+      required: false
+  - type: textarea
+    id: resources
+    attributes:
+      label: "Required resources & skills"
+    validations:
+      required: false
+  - type: textarea
+    id: budget
+    attributes:
+      label: "Estimated budget"
+    validations:
+      required: false
+  - type: dropdown
+    id: participation
+    attributes:
+      label: Would you participate in execution?
+      options:
+        - I can lead this initiative
+        - I can help execute this initiative
+        - I am submitting an idea only
+    validations:
+      required: true

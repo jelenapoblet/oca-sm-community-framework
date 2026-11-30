@@ -1,0 +1,28 @@
+name: Execution Task
+description: Define an actionable task for an approved initiative
+title: "[Task]: "
+body:
+  - type: input
+    id: initiative
+    attributes:
+      label: Parent initiative (issue link)
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Expected deliverable and acceptance criteria
+    validations:
+      required: true
+  - type: input
+    id: skills
+    attributes:
+      label: Required skills
+  - type: input
+    id: effort
+    attributes:
+      label: Estimated effort
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and coordination

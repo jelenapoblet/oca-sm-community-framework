@@ -1,0 +1,61 @@
+name: "Strategic Goal 1 — Adoption"
+description: Propose an initiative aligned with this strategic goal
+title: "[Initiative]: "
+body:
+  - type: markdown
+    attributes:
+      value: "OCA Strategic Goal 1 — Preferred open collaboration environment for Odoo delivery (discussion prototype)"
+  - type: dropdown
+    id: sm-goals
+    attributes:
+      label: S&M Goals
+      multiple: true
+      options:
+        - "1.1 — Qualified website traffic"
+        - "1.2 — Referrals to OCA App Store and repositories"
+        - "1.3 — Qualified traffic to Social Media"
+        - "1.4 — Qualified traffic to Youtube"
+        - "1.5 — Local event participation"
+        - "1.6 — Increase Shop sales (Visibility of products)"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or opportunity"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed initiative"
+    validations:
+      required: true
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: "Expected outcomes & KPIs"
+    validations:
+      required: false
+  - type: textarea
+    id: resources
+    attributes:
+      label: "Required resources & skills"
+    validations:
+      required: false
+  - type: textarea
+    id: budget
+    attributes:
+      label: "Estimated budget"
+    validations:
+      required: false
+  - type: dropdown
+    id: participation
+    attributes:
+      label: Would you participate in execution?
+      options:
+        - I can lead this initiative
+        - I can help execute this initiative
+        - I am submitting an idea only
+    validations:
+      required: true

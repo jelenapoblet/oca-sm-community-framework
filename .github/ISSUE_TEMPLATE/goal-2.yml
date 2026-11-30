@@ -1,0 +1,59 @@
+name: "Strategic Goal 2 — Contributions"
+description: Propose an initiative aligned with this strategic goal
+title: "[Initiative]: "
+body:
+  - type: markdown
+    attributes:
+      value: "OCA Strategic Goal 2 — Welcoming home for contributions (discussion prototype)"
+  - type: dropdown
+    id: sm-goals
+    attributes:
+      label: S&M Goals
+      multiple: true
+      options:
+        - "2.1 — First-time contributor conversion"
+        - "2.2 — Contributor onboarding engagement"
+        - "2.3 — Contributor recognition stories"
+        - "2.4 — Contributor success"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or opportunity"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed initiative"
+    validations:
+      required: true
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: "Expected outcomes & KPIs"
+    validations:
+      required: false
+  - type: textarea
+    id: resources
+    attributes:
+      label: "Required resources & skills"
+    validations:
+      required: false
+  - type: textarea
+    id: budget
+    attributes:
+      label: "Estimated budget"
+    validations:
+      required: false
+  - type: dropdown
+    id: participation
+    attributes:
+      label: Would you participate in execution?
+      options:
+        - I can lead this initiative
+        - I can help execute this initiative
+        - I am submitting an idea only
+    validations:
+      required: true

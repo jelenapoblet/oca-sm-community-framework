@@ -1,19 +1,22 @@
 # Contributing to the OCA S&M Community Framework
 
-> Unofficial working prototype. This is not yet an OCA-approved process or roadmap.
+> Unofficial working prototype for S&M WG discussion. This is not yet an OCA-approved process or roadmap.
 
-We want community members to **propose ideas and help execute them**. You do not need to be a developer or know Git to participate.
+We follow the familiar GitHub contribution model used across the OCA ecosystem: **Issues for discussion and tasks; Pull Requests for formal proposals, documentation changes and deliverables.** No additional submission interface is needed.
 
-## 1. Submit an idea (GitHub Issue)
+## 1. Choosing Issues or Pull Requests
 
-Use [New issue](../../issues/new/choose) and select the form matching the relevant **OCA strategic goal**. Select one or more corresponding S&M objectives and describe:
+**Initial idea or question — GitHub Issue**
 
-- Problem or opportunity and proposed action.
-- Expected benefit, measurable outcomes and intended audience.
-- Required resources, dependencies and any budget.
-- Whether you can lead, volunteer or only suggest the idea.
+Open a [new Issue](../../issues/new/choose) if the proposal needs discussion first. Select the most relevant OCA strategic goal, provide the problem/opportunity, intended impact, relevant S&M objectives and whether you can participate. Review existing Issues before opening a duplicate.
 
-An issue is a proposal for discussion, **not an authorization to act on behalf of OCA**.
+**Concrete initiative or project — Pull Request**
+
+If you already have a project plan, you can open a PR directly, without first creating an Issue. Copy `proposals/TEMPLATE.md` to a descriptive Markdown file under `proposals/2027/`. Include the strategic alignment, expected results and KPIs, scope, deliverables, required effort, budget, dependencies, ownership and proposed milestones. Link any related Issues with `Relates to #123`.
+
+**Execution task — GitHub Issue**
+
+Once an initiative is approved and prioritized, create linked task Issues specifying an owner, deliverable and acceptance criteria. Contributors can volunteer via Issue comments and submit work via PRs where appropriate.
 
 ## 2. WG review and decision
 
@@ -24,21 +27,15 @@ The S&M Working Group reviews strategic fit, community benefit, feasibility, cos
 - Refer cross-WG, policy, budget or governance matters to the Executive Director / appropriate body.
 - Decline with a documented reason.
 
-Decisions and rationale should be posted on the issue. The WG cannot approve expenditures or institutional commitments outside its delegated authority.
+Decisions and rationale should be documented on the PR or Issue. The WG cannot approve expenditures or institutional commitments outside its delegated authority. **Merging a PR does not constitute financial or organizational approval unless that approval has been explicitly documented.**
 
-## 3. Formalize a proposal using a Pull Request
+## 3. Roadmap, tasks and progress
 
-Where an initiative needs a detailed implementation plan, create a file under `proposals/2027/` using `proposals/TEMPLATE.md`, and open a PR referencing the idea issue (e.g. `Relates to #12`). The PR is where scope, deliverables, trade-offs and measures can be reviewed and refined.
+Approved initiatives move to the public roadmap when appropriately prioritized. Work is divided into small Issues linked to the parent initiative, with deliverables, acceptance criteria, skills and estimated effort. Use `help wanted` or `good first issue` labels when available.
 
-A PR is **optional for suggesting an idea**. Merge of a proposal records its documented review status, not automatic budget approval or authorization to speak for OCA.
+The initiative owner coordinates volunteer assignments, reviews results and reports outcomes. Contributions can include research, design, content, translations, outreach, event preparation or technical implementation.
 
-## 4. Roadmap and tasks
-
-Only initiatives with a recorded WG decision enter the proposed/approved roadmap as appropriate. Split work into small [Execution Task issues](../../issues/new/choose) linking the parent initiative, with deliverables, acceptance criteria, effort and required skills. Mark suitable tasks `help wanted` or `good first issue` when those labels are available.
-
-Volunteers can comment on tasks to offer help. Initiative owners coordinate assignment, review work and measure outcomes. Contribution can be research, writing, design, translation, events, outreach or technical work.
-
-## 5. Working statuses (proposed)
+## 4. Proposed statuses
 
 `Idea → Under review → Approved → Backlog / Ready → In progress → Done → Impact review`
 
@@ -53,13 +50,13 @@ Volunteers can comment on tasks to offer help. Initiative owners coordinate assi
 
 These are proposed fields for the official [OCA S&M Project](https://github.com/orgs/OCA/projects/13), **not currently configured or synchronized** here.
 
-## 6. Collaboration and safeguards
+## 5. Collaboration and safeguards
 
-- Be respectful, constructive and transparent; keep discussion public when practical.
-- Seek early participation from other affected Working Groups; S&M does not override their mandates.
-- Do not publish personal contact details, confidential sponsor discussions, internal budgets, credentials or sensitive information.
-- Sponsor outreach, public claims, use of OCA trademarks, commitments and expenditure require the appropriate authorization.
-- Record the owner, decision and date for every approved initiative; report progress and outcomes.
+- Follow OCA's established collaborative review practices; keep contributions respectful and traceable.
+- Engage other affected Working Groups early; S&M does not override their mandates.
+- Do not publish private contact details, confidential sponsor discussions, internal budgets, credentials or sensitive information.
+- Sponsor outreach, public claims, trademarks, commitments and expenditure require the appropriate authorization.
+- Record the initiative owner, decision and date; report progress and measured outcomes.
 - The official OCA governance framework, Executive Director and Board remain authoritative.
 
-This framework will be submitted for WG discussion and, if supported, the official OCA repository process.
+If approved by the WG, this proposal can be adapted to a future official OCA repository.

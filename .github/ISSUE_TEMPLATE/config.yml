@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the community contribution guide
+    url: https://github.com/jelenapoblet/oca-sm-community-framework/blob/main/CONTRIBUTING.md
+    about: Learn how ideas, proposal PRs and execution tasks fit together. This guide will be available on main after the prototype PR is merged.

@@ -4,7 +4,7 @@ Unofficial discussion prototype. The 15 candidate key results reflect the draft 
 
 ## Try it
 
-- [Interactive prototype (requires Pages activation)](https://jelenapoblet.github.io/oca-sm-community-framework/)
+- [Interactive prototype](https://jelenapoblet.github.io/oca-sm-community-framework/)
 - [Native GitHub Issue Forms](https://github.com/jelenapoblet/oca-sm-community-framework/issues/new/choose)
 
 The interactive form previews Markdown locally and does not submit data. Native issue forms create real public issues if submitted.
@@ -22,6 +22,3 @@ The core WG stays small while execution is open to the community. Budget decisio
 
 The sample roadmap is illustrative, not a live GitHub Project.
 
-## Enable GitHub Pages
-
-Settings → Pages → Deploy from a branch → main → / (root) → Save.
